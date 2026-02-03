@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>QUIZ-GAME</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="quiz.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    </head>
+    <body>
+        
+        <header>
+            <div class="logo-container">
+                <div class="logo">
+                    <img src="assets/logo/logo-quiz.png" alt="logo">
+                </div>
+                <h2>Quiz Battle</h2>
+            </div>
+            
+        </header>
+        <section class="nav-section">
+            <nav class="nav">
+                <div>
+                    <div class="nav-link">
+                        <i class="fa-solid fa-house"></i>
+                        <p class="link">Accueil</p>
+                    </div>
+                    <div class="nav-link">
+                        ⚔️
+                        <p class="link">Quizzer</p>
+                    </div>
+                    <div class="nav-link">
+                        <i class="fa-solid fa-trophy"></i>
+                        <p class="link">Classement</p>
+                    </div>
+                    <div class="nav-link">
+                        <i class="fa-solid fa-earth-americas"></i>
+                        <p class="link">Participer en ligne</p>
+                    </div>
+                    <div class="setting-section">
+                        <div class="nav-link">
+                            <i class="fa-solid fa-question"></i>
+                            <p class="link">Plus d'info</p>
+                        </div>
+                        <div class="nav-link">
+                            <i class="fa-solid fa-gear"></i>
+                            <p class="link">Paramètre</p>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </section>
+
+        <main>
+            <h1>Le quiz le plus addictif<br>de l'année !</h1>
+  
+            <p class="subtitle">Des milliers de questions • Thèmes délirants • Classements mondiaux</p>
+
+            <a href="#theme"><button class="start-btn"><i class="fas fa-rocket"></i>COMMENCER L'AVENTURE</button></a>
+        </main>
+
+        <section class="theme-section" id="theme">
+            <img src="assets/images/freepik__3-cartes-montrant-3-catgories-pour-un-jeu-de-quiz-__34162.png" alt="thème-photo">
+            <div class="search-div">
+                <input class="search" type="search" placeholder="Chercher des thèmes...">
+                <span>🔍</span>
+            </div>
+            <div class="themes-grid">
+                <div class="theme-card" data-id="1"> 
+                    <div class="theme-icon">🎬</div>
+                    <h3>Cinéma & Séries</h3>
+                    <p>Films cultes, acteurs, citations, Netflix...</p>
+                </div>
+            
+                <div class="theme-card" data-id="2">
+                    <div class="theme-icon">🎤</div>
+                    <h3>Musique</h3>
+                    <p>Artistes, paroles, années 80 à aujourd’hui</p>
+                </div>
+            
+                <div class="theme-card" data-id="3">
+                    <div class="theme-icon" id="">🌍</div>
+                    <h3>Géographie</h3>
+                    <p>Capitales, drapeaux, merveilles du monde</p>
+                </div>
+            
+                <div class="theme-card" data-id="4">
+                    <div class="theme-icon">🧠</div>
+                    <h3>Culture Générale</h3>
+                    <p>Le fourre-tout infernal et addictif</p>
+                </div>
+            
+                <div class="theme-card" data-id="5">
+                    <div class="theme-icon">⚽</div>
+                    <h3>Sport</h3>
+                    <p>Foot, JO, records, légendes sportives</p>
+                </div>
+            
+                <div class="theme-card" data-id="6">
+                    <div class="theme-icon">🧪</div>
+                    <h3>Sciences</h3>
+                    <p>Physique, chimie, espace, découvertes folles</p>
+                </div>
+            
+                <div class="theme-card" data-id="7">
+                    <div class="theme-icon">🍔</div>
+                    <h3>Nourriture & Cuisine</h3>
+                    <p>Plats du monde, ingrédients, émissions culinaires</p>
+                </div>
+            
+                <div class="theme-card" data-id="8">
+                    <div class="theme-icon">🎮</div>
+                    <h3>Jeux Vidéo</h3>
+                    <p>Personnages, studios, classiques et AAA</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="game-section">
+            <p id="question-zone"></p>
+            <div class="ligne-vide">
+                <hr class="ligne-verte" id="ligne1">
+                <hr class="ligne-verte" id="ligne2">
+                <hr class="ligne-verte" id="ligne3">
+                <hr class="ligne-verte" id="ligne4">
+                <hr class="ligne-verte" id="ligne5">
+                <span class="count"></span>
+            </div>
+            <div id="options-zone">
+
+            </div>
+            <button id="next">Question Suivante →</button>
+            <button class="reset-btn" id="reset">Changer de catégorie ?</button>
+        </section>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
