@@ -248,6 +248,7 @@ h1 {
     font-weight: 700;
     color: var(--primary-dark);
     text-align: center;
+    padding-inline: 65px;
 }
 
 #options-zone {

@@ -88,6 +88,156 @@ const quizTheme = [
                 answer: "L'Afrique"
             }
         ]
+    },
+    {
+        id: 4,
+        questions: [
+            {
+                question: "Quel est le plus grand désert chaud du monde ?",
+                options: ["Le Sahara", "Le Gobi", "Le Kalahari", "Le désert d'Arabie"],
+                answer: "Le Sahara"
+            },
+            {
+                question: "Dans quel pays se trouve la Grande Barrière de corail ?",
+                options: ["Indonésie", "Australie", "Brésil", "Mexique"],
+                answer: "Australie"
+            },
+            {
+                question: "Quelle est la monnaie officielle du Japon ?",
+                options: ["Yuan", "Won", "Yen", "Ringgit"],
+                answer: "Yen"
+            },
+            {
+                question: "Quel est le plus haut bâtiment du monde en 2026 ?",
+                options: ["Burj Khalifa", "Shanghai Tower", "Merdeka 118", "One World Trade Center"],
+                answer: "Burj Khalifa"
+            },
+            {
+                question: "Quel océan est le plus grand du monde ?",
+                options: ["Océan Atlantique", "Océan Indien", "Océan Pacifique", "Océan Arctique"],
+                answer: "Océan Pacifique"
+            }
+        ]
+    },
+    {
+        id: 5,
+        questions: [
+            {
+                question: "Dans quel sport utilise-t-on un 'shuttlecock' ?",
+                options: ["Tennis", "Badminton", "Volleyball", "Squash"],
+                answer: "Badminton"
+            },
+            {
+                question: "Combien de joueurs composent une équipe de football sur le terrain (hors gardien) ?",
+                options: ["10", "11", "9", "8"],
+                answer: "10"
+            },
+            {
+                question: "Quel pays a remporté le plus de médailles d'or aux Jeux Olympiques d'été (tous temps confondus) ?",
+                options: ["États-Unis", "Chine", "Russie / URSS", "Grande-Bretagne"],
+                answer: "États-Unis"
+            },
+            {
+                question: "Quel est le nom du trophée remporté par le vainqueur de la Ligue des Champions UEFA ?",
+                options: ["Coupe du Monde", "Ballon d'Or", "Coupe aux Grandes Oreilles", "Coupe Stanley"],
+                answer: "Coupe aux Grandes Oreilles"
+            },
+            {
+                question: "Dans quel sport Michael Jordan est-il une légende mondiale ?",
+                options: ["Baseball", "Basket-ball", "Football américain", "Golf"],
+                answer: "Basket-ball"
+            }
+        ]
+    },
+    {
+        id: 6,
+        questions: [
+            {
+                question: "Quel est l'élément chimique le plus abondant dans l'univers ?",
+                options: ["L'oxygène", "L'hydrogène", "Le carbone", "L'hélium"],
+                answer: "L'hydrogène"
+            },
+            {
+                question: "Quel est le plus grand animal ayant jamais vécu sur Terre ?",
+                options: ["Le dinosaure Argentinosaurus", "La baleine bleue", "Le mégalodon", "Le Titanoboa"],
+                answer: "La baleine bleue"
+            },
+            {
+                question: "Quelle est la plus haute montagne du système solaire ?",
+                options: ["Le Mont Everest", "Le Mauna Kea", "Olympus Mons sur Mars", "Le Rheasilvia sur Vesta"],
+                answer: "Olympus Mons sur Mars"
+            },
+            {
+                question: "Qui a découvert la pénicilline en 1928 ?",
+                options: ["Louis Pasteur", "Alexander Fleming", "Marie Curie", "Robert Koch"],
+                answer: "Alexander Fleming"
+            },
+            {
+                question: "Quel est le plus grand océan de la Terre ?",
+                options: ["L'océan Atlantique", "L'océan Indien", "L'océan Pacifique", "L'océan Arctique"],
+                answer: "L'océan Pacifique"
+            }
+        ]
+    },
+    {
+        id: 7,  
+        questions: [
+            {
+                question: "Quel est le plat national de Madagascar ?",
+                options: ["Le couscous", "Le romazava", "Le fufu", "Le bobotie"],
+                answer: "Le romazava"
+            },
+            {
+                question: "De quel pays provient la pizza Margherita ?",
+                options: ["Italie", "France", "Grèce", "Espagne"],
+                answer: "Italie"
+            },
+            {
+                question: "Quel est l'ingrédient principal du guacamole ?",
+                options: ["Tomate", "Avocat", "Poivron", "Oignon"],
+                answer: "Avocat"
+            },
+            {
+                question: "Quel aliment ne se périme jamais naturellement ?",
+                options: ["Le miel", "Le riz", "Le sucre", "Le sel"],
+                answer: "Le miel"
+            },
+            {
+                question: "Quel est le dessert italien fait de couches de café, mascarpone et biscuits imbibés ?",
+                options: ["Tiramisu", "Cannoli", "Panna cotta", "Gelato"],
+                answer: "Tiramisu"
+            }
+        ]
+    },
+    {
+        id: 8,
+        questions: [
+            {
+                question: "Quel est le personnage principal de la saga The Legend of Zelda ?",
+                options: ["Mario", "Link", "Sonic", "Master Chief"],
+                answer: "Link"
+            },
+            {
+                question: "Dans quel jeu vidéo trouve-t-on la célèbre phrase 'It's dangerous to go alone! Take this.' ?",
+                options: ["Super Mario Bros", "The Legend of Zelda", "Pokémon Rouge", "Final Fantasy VII"],
+                answer: "The Legend of Zelda"
+            },
+            {
+                question: "Quel studio a créé la série Grand Theft Auto ?",
+                options: ["Ubisoft", "Rockstar Games", "Electronic Arts", "Activision"],
+                answer: "Rockstar Games"
+            },
+            {
+                question: "Quel est le jeu vidéo le plus vendu de tous les temps (en 2026) ?",
+                options: ["Grand Theft Auto V", "Minecraft", "Tetris", "PUBG"],
+                answer: "Minecraft"
+            },
+            {
+                question: "Dans quel jeu trouve-t-on le personnage de Kratos ?",
+                options: ["God of War", "Devil May Cry", "Dark Souls", "Bloodborne"],
+                answer: "God of War"
+            }
+        ]
     }
 ];
 
